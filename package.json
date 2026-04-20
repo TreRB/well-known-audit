@@ -1,0 +1,44 @@
+{
+  "name": "valtik-well-known-audit",
+  "version": "0.1.0",
+  "description": "Enumerate and audit every /.well-known/ resource on a domain. Flags compliance gaps + oversharing (exposed internal bundle IDs, weak OIDC algs, leaked app identifiers).",
+  "type": "module",
+  "bin": {
+    "well-known-audit": "src/cli.js"
+  },
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test --test-reporter=spec test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "security",
+    "audit",
+    "well-known",
+    "recon",
+    "compliance",
+    "cli"
+  ],
+  "author": "Valtik Studios LLC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TreRB/well-known-audit"
+  },
+  "bugs": {
+    "url": "https://github.com/TreRB/well-known-audit/issues"
+  },
+  "homepage": "https://github.com/TreRB/well-known-audit#readme",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.3"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}
